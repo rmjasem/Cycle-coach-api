@@ -161,6 +161,10 @@ app.post("/api/chat", async (req, res) => {
 });
 
 // ---------------------------------------------------------------- health --
+app.get("/", (req, res) =>
+  res.json({ message: "Cycle Coach API is running. Try /api/health or /api/profile." })
+);
+
 app.get("/api/health", (req, res) => res.json({ ok: true }));
 
 app.listen(PORT, () => console.log(`API listening on port ${PORT}`));
