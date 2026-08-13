@@ -22,7 +22,7 @@ if (!MONGODB_URI) {
 }
 
 mongoose
-  .connect(MONGODB_URI, { dbName: "crossfit_coach" })
+  .connect(MONGODB_URI, { dbName: "Crossfit_coach" })
   .then(() => console.log("Connected to MongoDB"))
   .catch((err) => {
     console.error("MongoDB connection failed:", err.message);
